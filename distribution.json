@@ -6,7 +6,7 @@
    "name": "더로그 · 개인 시험 서버",
    "description": "녹사 개인 시험 서버 (49.174.2.173:6112)",
    "icon": "https://raw.githubusercontent.com/nocksa/rogue-helios-feed/main/images/emblem.png",
-   "version": "0.2.47",
+   "version": "0.2.48",
    "address": "49.174.2.173:6112",
    "minecraftVersion": "26.2",
    "javaOptions": {
@@ -155,16 +155,16 @@
      }
     },
     {
-     "id": "rogue:roguemobs-0.1.0:0.2.42-personal",
+     "id": "rogue:roguemobs-0.1.0:0.2.48-personal",
      "name": "roguemobs-0.1.0.jar",
      "type": "FabricMod",
      "required": {
       "value": true
      },
      "artifact": {
-      "size": 87456,
-      "MD5": "b7912ae94be2d236d3e67dd79e1cfb69",
-      "url": "https://github.com/nocksa/rogue-helios-feed/releases/download/mods/b7912ae94b-roguemobs-0.1.0-personal.jar",
+      "size": 89365,
+      "MD5": "aac031387007d31b7b5cb52225e26abb",
+      "url": "https://github.com/nocksa/rogue-helios-feed/releases/download/mods/aac0313870-roguemobs-0.1.0-personal.jar",
       "path": "roguemobs-0.1.0.jar"
      }
     },
@@ -197,16 +197,16 @@
      }
     },
     {
-     "id": "rogue:rogueui-0.1.0:0.2.47-personal",
+     "id": "rogue:rogueui-0.1.0:0.2.48-personal",
      "name": "rogueui-0.1.0.jar",
      "type": "FabricMod",
      "required": {
       "value": true
      },
      "artifact": {
-      "size": 97806369,
-      "MD5": "43d761f6270ea7cf4a92540a0e117ec5",
-      "url": "https://github.com/nocksa/rogue-helios-feed/releases/download/mods/43d761f627-rogueui-0.1.0-personal.jar",
+      "size": 129269846,
+      "MD5": "89bac5836b250a57155ba3f88a6d7a4e",
+      "url": "https://github.com/nocksa/rogue-helios-feed/releases/download/mods/89bac5836b-rogueui-0.1.0-personal.jar",
       "path": "rogueui-0.1.0.jar"
      }
     },
