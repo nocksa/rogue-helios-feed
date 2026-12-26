@@ -6,7 +6,7 @@
    "name": "더로그 · 개인 시험 서버",
    "description": "녹사 개인 시험 서버 (49.174.2.173:6112)",
    "icon": "https://raw.githubusercontent.com/nocksa/rogue-helios-feed/main/images/emblem.png",
-   "version": "0.2.52",
+   "version": "0.2.53",
    "address": "49.174.2.173:6112",
    "minecraftVersion": "26.2",
    "javaOptions": {
@@ -155,16 +155,16 @@
      }
     },
     {
-     "id": "rogue:roguemobs-0.1.0:0.2.48-personal",
+     "id": "rogue:roguemobs-0.1.0:0.2.53-personal",
      "name": "roguemobs-0.1.0.jar",
      "type": "FabricMod",
      "required": {
       "value": true
      },
      "artifact": {
-      "size": 89365,
-      "MD5": "aac031387007d31b7b5cb52225e26abb",
-      "url": "https://github.com/nocksa/rogue-helios-feed/releases/download/mods/aac0313870-roguemobs-0.1.0-personal.jar",
+      "size": 89675,
+      "MD5": "483a3975d6008ba2e1c2519c0cd1e0fe",
+      "url": "https://github.com/nocksa/rogue-helios-feed/releases/download/mods/483a3975d6-roguemobs-0.1.0-personal.jar",
       "path": "roguemobs-0.1.0.jar"
      }
     },
@@ -183,30 +183,30 @@
      }
     },
     {
-     "id": "rogue:roguetopdown-0.1.0:0.2.52-personal",
+     "id": "rogue:roguetopdown-0.1.0:0.2.53-personal",
      "name": "roguetopdown-0.1.0.jar",
      "type": "FabricMod",
      "required": {
       "value": true
      },
      "artifact": {
-      "size": 4504178,
-      "MD5": "9cf1d548048052bc74555791a9e5d331",
-      "url": "https://github.com/nocksa/rogue-helios-feed/releases/download/mods/9cf1d54804-roguetopdown-0.1.0-personal.jar",
+      "size": 4534374,
+      "MD5": "cf9720950569f474514778bf276b1d83",
+      "url": "https://github.com/nocksa/rogue-helios-feed/releases/download/mods/cf97209505-roguetopdown-0.1.0-personal.jar",
       "path": "roguetopdown-0.1.0.jar"
      }
     },
     {
-     "id": "rogue:rogueui-0.1.0:0.2.52-personal",
+     "id": "rogue:rogueui-0.1.0:0.2.53-personal",
      "name": "rogueui-0.1.0.jar",
      "type": "FabricMod",
      "required": {
       "value": true
      },
      "artifact": {
-      "size": 147243982,
-      "MD5": "41b64f6ba22de98d09d3cf7b1e4819c8",
-      "url": "https://github.com/nocksa/rogue-helios-feed/releases/download/mods/41b64f6ba2-rogueui-0.1.0-personal.jar",
+      "size": 156364095,
+      "MD5": "5efabc457884238f6ac546a3f4269be2",
+      "url": "https://github.com/nocksa/rogue-helios-feed/releases/download/mods/5efabc4578-rogueui-0.1.0-personal.jar",
       "path": "rogueui-0.1.0.jar"
      }
     },
